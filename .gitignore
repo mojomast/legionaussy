@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+/legiona
+/legionaussy
+/test_runner
+
+# Local state / markers
+.built
+.failed
+.DS_Store
